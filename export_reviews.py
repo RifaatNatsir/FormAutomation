@@ -1,13 +1,12 @@
 """Ekspor setiap kartu ulasan HTML ke PNG, lalu kemas sebagai ZIP."""
 from pathlib import Path
 import argparse
-import re
 from zipfile import ZipFile, ZIP_DEFLATED
 
 from PIL import Image
 from playwright.sync_api import sync_playwright
 from playwright.sync_api import Error as PlaywrightError
-from project_paths import IMAGE_ROOT, EXPORT_ROOT, PART_SUFFIX, discover_sources, image_name
+from project_paths import CARD_OPEN_TAG, IMAGE_ROOT, EXPORT_ROOT, PART_SUFFIX, discover_sources, image_name
 
 OUTPUT = IMAGE_ROOT
 
@@ -48,7 +47,7 @@ def main(argv=None):
             page.goto(source.as_uri())
             page.evaluate('document.fonts.ready')
             cards = page.locator('.review-card, .rc')
-            expected = len(re.findall(r'<div\s+class="(?:review-card|rc)"\s*>', source.read_text(encoding='utf-8')))
+            expected = len(CARD_OPEN_TAG.findall(source.read_text(encoding='utf-8')))
             assert cards.count() == expected and expected > 0
             for index in range(cards.count()):
                 card = cards.nth(index)

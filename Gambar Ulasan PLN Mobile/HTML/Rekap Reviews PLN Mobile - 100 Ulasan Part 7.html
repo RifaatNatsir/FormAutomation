@@ -1,0 +1,1534 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Simulasi Review PLN Mobile (100 Ulasan - Selang-Seling Putih &amp; Hitam)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #18181b;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+      font-family: 'Roboto', Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      gap: 4px;
+    }
+
+    .rc {
+      padding: 16px 16px 20px 16px;
+      width: 500px;
+    }
+
+    .rc-light {
+      background: #ffffff;
+      border-bottom: 1px solid #e0e0e0;
+    }
+
+    .rc-light .nm {
+      color: #202124;
+    }
+
+    .rc-light .dt,
+    .rc-light .do {
+      color: #70757a;
+    }
+
+    .rc-light .tx {
+      color: #3c4043;
+    }
+
+    .rc-dark {
+      background: #000000;
+      border-bottom: 1px solid #262626;
+    }
+
+    .rc-dark .nm {
+      color: #f8fafc;
+    }
+
+    .rc-dark .dt,
+    .rc-dark .do {
+      color: #9aa0a6;
+    }
+
+    .rc-dark .tx {
+      color: #e2e8f0;
+    }
+
+    .hd {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+    }
+
+    .lf {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .av {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      font-weight: 500;
+      color: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .nm {
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .mt {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 2px;
+    }
+
+    .st {
+      color: #4285F4;
+      font-size: 15px;
+      letter-spacing: 1px;
+    }
+
+    .dt {
+      font-size: 12px;
+    }
+
+    .do {
+      font-size: 20px;
+      padding: 0 4px;
+    }
+
+    .tx {
+      font-size: 14px;
+      line-height: 1.6;
+      margin-top: 10px;
+      padding-left: 52px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1a73e8;">AP</div>
+        <div>
+          <div class="nm">Abimanyu Pratama</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Sekarang isi ulang token listrik rumah tangga jauh lebih santai, tinggal pesan dari sofa ruang
+      keluarga.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#ad1457;">AK</div>
+        <div>
+          <div class="nm">Adelia Kartika</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Susunan fitur di beranda terasa sangat teratur sehingga tidak bikin pusing saat pertama kali
+      membuka.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1b5e20;">BM</div>
+        <div>
+          <div class="nm">Bara Mahendra</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Pengaduan gangguan gardu di blok perumahan kami kemarin cepat sekali direspons oleh petugas jaga.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#e65100;">CP</div>
+        <div>
+          <div class="nm">Cahyani Putri</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Bayar tagihan listrik bulanan jadi tidak pernah telat lagi karena prosesnya hanya beberapa ketukan.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#0d47a1;">DO</div>
+        <div>
+          <div class="nm">Damaris Oktavia</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Mengirimkan foto stand meter lewat aplikasi bikin tagihan setiap bulan benar-benar sesuai angka
+      asli.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#558b2f;">EG</div>
+        <div>
+          <div class="nm">Efraim Gunawan</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Proses permohonan tambah daya rumah kemarin berjalan lancar tanpa harus cuti kerja ke kantor PLN.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#880e4f;">FN</div>
+        <div>
+          <div class="nm">Fadilla Ningsih</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Riwayat transaksi prabayar terekam lengkap sehingga gampang dicek kembali kapan saja dibutuhkan.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#006064;">GH</div>
+        <div>
+          <div class="nm">Gavin Hermawan</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Notifikasi jadwal pemeliharaan jaringan di wilayah tempat tinggal sangat membantu mengatur jam
+      kerja.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1565c0;">HA</div>
+        <div>
+          <div class="nm">Hafizh Alamsyah</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Sudah lama mengandalkan PLN Mobile untuk mengurus listrik rumah dan studio, semuanya berjalan mulus.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#bf360c;">IM</div>
+        <div>
+          <div class="nm">Inez Maharani</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Tersedia banyak pilihan metode pembayaran mulai dari transfer bank hingga dompet digital populer.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#2e7d32;">JW</div>
+        <div>
+          <div class="nm">Jansen Wibowo</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Saat meteran mendadak muncul tulisan gagal masukkan token, panduan perbaikannya langsung membantu.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#4a148c;">KR</div>
+        <div>
+          <div class="nm">Kalista Ramadhani</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Aplikasi tetap terasa ringan meski dipasang di ponsel lama, tetapi seluruh layanan penting ada
+      semua.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1a73e8;">LS</div>
+        <div>
+          <div class="nm">Lukas Setiawan</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Grafik riwayat pemakaian energi per bulan mendorong keluarga kami lebih hemat menggunakan listrik.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#ad1457;">MK</div>
+        <div>
+          <div class="nm">Marwa Khairunnisa</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Pendaftaran pasang baru untuk bangunan rumah subsidi kemarin sangat jelas alur dan estimasi
+      biayanya.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1b5e20;">NK</div>
+        <div>
+          <div class="nm">Narendra Kusuma</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Kode dua puluh digit token langsung muncul begitu pembayaran terverifikasi, tanpa harus menunggu
+      lama.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#e65100;">OA</div>
+        <div>
+          <div class="nm">Oktavia Anggraini</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Ukuran huruf dan ikon menunya pas dibaca sehingga ayah dan ibu di rumah mudah memakainya sendiri.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#0d47a1;">PN</div>
+        <div>
+          <div class="nm">Pradipta Nugroho</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Memantau posisi petugas teknis lewat peta pengaduan membuat pelanggan tenang saat menunggu
+      perbaikan.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#558b2f;">QA</div>
+        <div>
+          <div class="nm">Qaila Azzahra</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Cukup memakai satu akun untuk mengelola lima meteran kamar sewa sekaligus dengan rapi dan terpisah.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#880e4f;">RS</div>
+        <div>
+          <div class="nm">Rendra Saputro</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Struk pembayaran digital mudah disimpan ke ponsel sebagai bukti arsip keuangan keluarga tiap bulan.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#006064;">SP</div>
+        <div>
+          <div class="nm">Safina Permata</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Pembaruan terakhir terasa membawa peningkatan kecepatan signifikan saat membuka daftar riwayat.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1565c0;">TW</div>
+        <div>
+          <div class="nm">Tantra Wijaya</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Fitur pengingat otomatis sebelum tanggal jatuh tempo membantu mencegah keterlambatan bayar tagihan.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#bf360c;">US</div>
+        <div>
+          <div class="nm">Ulina Salsabila</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Nominal pembelian pulsa listrik tersedia dari angka kecil hingga besar sesuai keperluan
+      masing-masing.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#2e7d32;">VK</div>
+        <div>
+          <div class="nm">Vero Kurniawan</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Fitur perkiraan biaya tambah daya sangat menolong dalam menyusun anggaran sebelum mengajukan resmi.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#4a148c;">WS</div>
+        <div>
+          <div class="nm">Wahyono Santoso</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Layanan bantuan obrolan di aplikasi sangat responsif dan menjawab kendala dengan bahasa yang ramah.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1a73e8;">YM</div>
+        <div>
+          <div class="nm">Yolanda Melati</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Hadirnya layanan PLN dalam satu genggaman benar-benar terasa kemudahannya bagi masyarakat luas.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#ad1457;">ZR</div>
+        <div>
+          <div class="nm">Zakiya Rahmawati</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Jika lupa menyalin kode token setelah bayar, kita tinggal membukanya lagi di halaman histori
+      transaksi.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1b5e20;">AP</div>
+        <div>
+          <div class="nm">Aksara Putra</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Status penanganan gangguan diperbarui bertahap mulai dari laporan masuk sampai listrik menyala
+      normal.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#e65100;">BP</div>
+        <div>
+          <div class="nm">Bunga Puspitasari</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Mengecek estimasi tagihan di pertengahan bulan bikin saya bisa mengerem penggunaan perangkat berat.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#0d47a1;">CM</div>
+        <div>
+          <div class="nm">Cakra Mahesa</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Desain tampilan terlihat modern dan bersih sehingga nyaman dipakai kapan saja termasuk malam hari.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#558b2f;">DW</div>
+        <div>
+          <div class="nm">Dania Wulandari</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Sangat tertolong ketika alarm meteran berbunyi pas hujan deras, beli token langsung beres dari
+      kamar.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#880e4f;">ER</div>
+        <div>
+          <div class="nm">Elian Ramadhan</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Verifikasi nomor ponsel saat pendaftaran pertama berlangsung cepat dan kode OTP langsung diterima.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#006064;">FH</div>
+        <div>
+          <div class="nm">Farida Hasanah</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Setiap pengaduan diberi nomor tiket resmi yang memudahkan pengecekan bila suatu saat dibutuhkan.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1565c0;">GP</div>
+        <div>
+          <div class="nm">Ganda Prasetyo</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Meskipun merantau jauh di pulau seberang, saya tetap rutin mengisikan token rumah orang tua di desa.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#bf360c;">HK</div>
+        <div>
+          <div class="nm">Hana Kartikasari</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Detail biaya admin, pajak penerangan, dan total kWh ditampilkan terbuka sebelum menyelesaikan bayar.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#2e7d32;">IH</div>
+        <div>
+          <div class="nm">Ihsanul Hakim</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Daftar pertanyaan umum di pusat bantuan sangat lengkap untuk menyelesaikan masalah ringan meteran.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#4a148c;">JP</div>
+        <div>
+          <div class="nm">Jovian Pratama</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Aplikasi yang menurut saya wajib dimiliki setiap rumah tangga agar urusan kelistrikan selalu lancar.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1a73e8;">KL</div>
+        <div>
+          <div class="nm">Keisha Larasati</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Pengajuan perubahan layanan daya dari rumah berjalan mulus tanpa harus antre panjang di loket
+      kantor.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#ad1457;">LC</div>
+        <div>
+          <div class="nm">Lintang Cahyani</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Data pemakaian listrik bulanan yang tersaji rapi membantu saya membandingkan konsumsi tiap musim.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1b5e20;">MD</div>
+        <div>
+          <div class="nm">Miko Darmawan</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Konfirmasi nama pemilik ID pelanggan sebelum pembayaran sangat efektif mencegah salah isi meteran.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#e65100;">NH</div>
+        <div>
+          <div class="nm">Nayla Handayani</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Menghemat banyak tenaga di tengah kesibukan kerja karena urusan tagihan selesai kurang dari semenit.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#0d47a1;">OF</div>
+        <div>
+          <div class="nm">Oskar Firmansyah</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Fitur SwaCAM rutin saya gunakan setiap akhir periode dan hasilnya selalu tercatat akurat di sistem.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#558b2f;">PD</div>
+        <div>
+          <div class="nm">Pramesti Dewi</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Kabar promo tambah daya resmi sering tampil langsung di halaman awal sehingga tidak ketinggalan
+      info.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#880e4f;">QN</div>
+        <div>
+          <div class="nm">Qoriatun Nisa</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Saat dahan pohon menyentuh kabel jaringan di depan jalan, laporan lewat aplikasi segera ditangani
+      tim.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#006064;">RA</div>
+        <div>
+          <div class="nm">Reza Ardianto</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Setiap nomor ID pelanggan bisa diberi label pribadi agar tidak tertukar antara rumah dan tempat
+      usaha.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1565c0;">SO</div>
+        <div>
+          <div class="nm">Sania Oktaviani</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Akses aplikasi tetap stabil walaupun dibuka menggunakan jaringan seluler standar di daerah
+      pinggiran.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#bf360c;">TH</div>
+        <div>
+          <div class="nm">Tegar Herlambang</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Rincian komponen tagihan ditampilkan secara terbuka sehingga mudah dicocokkan dengan pemakaian
+      bulanan.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#2e7d32;">UW</div>
+        <div>
+          <div class="nm">Umar Wirawan</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Layanan digital seperti ini memangkas banyak waktu urusan administrasi listrik yang dulu terasa
+      lama.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#4a148c;">VN</div>
+        <div>
+          <div class="nm">Valerie Natalia</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Resi pembayaran elektronik bisa langsung diteruskan ke grup keluarga dengan satu ketukan tombol
+      bagikan.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1a73e8;">WP</div>
+        <div>
+          <div class="nm">Wibisana Putra</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Permohonan penyambungan sementara untuk kegiatan warga kemarin diproses tepat sesuai jadwal acara.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#ad1457;">YL</div>
+        <div>
+          <div class="nm">Yuniar Lestari</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Peta lokasi kantor layanan PLN terdekat sangat berguna saat ingin melakukan konsultasi secara
+      langsung.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1b5e20;">ZR</div>
+        <div>
+          <div class="nm">Zulfikar Rahman</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Membeli token listrik pada hari libur panjang ataupun tengah malam tetap berhasil masuk dalam
+      sekejap.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#e65100;">AS</div>
+        <div>
+          <div class="nm">Alvino Saputra</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Update proses perbaikan gardu di sekitar lingkungan bikin warga tahu perkiraan waktu listrik
+      kembali.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#0d47a1;">BA</div>
+        <div>
+          <div class="nm">Brigita Amelia</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Pemilik usaha katering sangat terbantu karena seluruh catatan biaya listrik terekap otomatis per
+      bulan.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#558b2f;">CW</div>
+        <div>
+          <div class="nm">Cipta Wibisono</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Tata letak tombol terasa ergonomis sehingga gampang dioperasikan walaupun hanya memakai satu tangan.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#880e4f;">DK</div>
+        <div>
+          <div class="nm">Dewi Kusumawati</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Pembayaran pascabayar tiap tanggal awal bulan selalu mulus tanpa pernah mengalami potongan saldo
+      ganda.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#006064;">ES</div>
+        <div>
+          <div class="nm">Erlando Syahputra</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Proses menautkan nomor meteran baru ke akun pengguna sangat singkat dan langsung aktif tersimpan.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1565c0;">FN</div>
+        <div>
+          <div class="nm">Fauzan Nugraha</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Salah satu aplikasi pelayanan publik paling konsisten yang benar-benar membantu kebutuhan
+      sehari-hari.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#bf360c;">GP</div>
+        <div>
+          <div class="nm">Griselda Putri</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Praktis sekali untuk mengecek apakah padamnya aliran listrik hanya di rumah atau mencakup satu
+      wilayah.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#2e7d32;">HP</div>
+        <div>
+          <div class="nm">Hendra Permana</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Setiap formulir permohonan disertai panduan syarat yang jelas sehingga proses pengajuan minim
+      kesalahan.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#4a148c;">IS</div>
+        <div>
+          <div class="nm">Intan Safira</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Pembayaran menggunakan virtual account bank langsung terkonfirmasi otomatis tanpa unggah struk
+      manual.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1a73e8;">JH</div>
+        <div>
+          <div class="nm">Jordy Hidayat</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Mengontrol pemakaian listrik beberapa rumah keluarga dari satu aplikasi terasa jauh lebih efisien
+      kini.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#ad1457;">KR</div>
+        <div>
+          <div class="nm">Kamilah Rahayu</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Petugas teknis yang datang menindaklanjuti laporan gangguan sangat profesional, rapi, dan
+      komunikatif.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1b5e20;">LA</div>
+        <div>
+          <div class="nm">Lutfian Akbar</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Performa aplikasi sekarang jauh lebih stabil dibandingkan dulu, hampir tidak pernah berhenti
+      mendadak.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#e65100;">MD</div>
+        <div>
+          <div class="nm">Meisya Damayanti</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Sedang perjalanan dinas ke luar daerah pun tetap tenang karena tagihan rumah bisa dibayar dari jauh.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#0d47a1;">NP</div>
+        <div>
+          <div class="nm">Nanda Pratama</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Rekap histori pembayaran satu tahun penuh memudahkan saya menyusun anggaran rutin energi rumah
+      tangga.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#558b2f;">OW</div>
+        <div>
+          <div class="nm">Oktavianus Wijaya</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Semua urusan mulai dari beli token, bayar bulanan, sampai pengaduan gangguan menyatu rapi di satu
+      tempat.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#880e4f;">PA</div>
+        <div>
+          <div class="nm">Puspita Anggraeni</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Inovasi pelayanan publik berbasis digital yang cepat, transparan, dan mudah diakses oleh semua
+      kalangan.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#006064;">RK</div>
+        <div>
+          <div class="nm">Raka Kurnia</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Ikon layanan utama tersusun jelas di layar depan tanpa membuat pengguna bingung mencari menu
+      penting.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1565c0;">SM</div>
+        <div>
+          <div class="nm">Salsabila Maulida</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Pemisahan angka token tiap empat digit memudahkan saat memasukkan kode ke tombol meteran prabayar.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#bf360c;">TA</div>
+        <div>
+          <div class="nm">Taufikurrohman Ali</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Tidak perlu lagi keluar ongkos transportasi ataupun menunggu antrean loket demi melunasi tagihan
+      listrik.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#2e7d32;">UN</div>
+        <div>
+          <div class="nm">Uswah Nabila</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Notifikasi transaksi berhasil muncul seketika dan bukti bayar langsung masuk ke arsip riwayat
+      aplikasi.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#4a148c;">VK</div>
+        <div>
+          <div class="nm">Vandra Kusuma</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Proses pengajuan migrasi meteran lama ke sistem prabayar terasa lebih ringkas dan jelas tahapannya.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1a73e8;">WN</div>
+        <div>
+          <div class="nm">Winda Novitasari</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Perlindungan keamanan akun membuat saya merasa tenang menyimpan beberapa ID pelanggan sekaligus.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#ad1457;">YS</div>
+        <div>
+          <div class="nm">Yudha Santoso</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Nominal tagihan bulanan muncul lebih awal sehingga keluarga punya waktu leluasa menyiapkan dananya.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1b5e20;">ZU</div>
+        <div>
+          <div class="nm">Zahira Utami</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Tetap lancar dijalankan di ponsel berspesifikasi sederhana tanpa membuat perangkat cepat panas.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#e65100;">AP</div>
+        <div>
+          <div class="nm">Ananda Prasetya</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Keluhan tegangan listrik naik turun di jalan rumah kami kemarin langsung dicek tuntas oleh tim
+      teknis.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#0d47a1;">BH</div>
+        <div>
+          <div class="nm">Bayu Hermawan</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Apresiasi besar untuk pengembangan aplikasi ini yang terus menghadirkan fitur bermanfaat bagi
+      pelanggan.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#558b2f;">CM</div>
+        <div>
+          <div class="nm">Clarissa Melati</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Secara menyeluruh pengalaman memakai aplikasi resmi ini sangat memuaskan dan layak direkomendasikan.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#880e4f;">DR</div>
+        <div>
+          <div class="nm">Dika Ramadhan</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Keterangan status pembayaran tertunda ditulis jelas sehingga pengguna tidak panik saat menunggu
+      proses.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#006064;">ER</div>
+        <div>
+          <div class="nm">Esti Rahayu</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Informasi total kWh yang diperoleh tertera gamblang pada struk sehingga mudah menghitung pemakaian
+      harian.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1565c0;">FA</div>
+        <div>
+          <div class="nm">Fikri Alfarizi</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Saat sekring rumah sering turun tiba-tiba, tiket pengaduan langsung menghubungkan kami dengan tim
+      terdekat.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#bf360c;">GW</div>
+        <div>
+          <div class="nm">Ghea Wulandari</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Penentuan titik lokasi peta pada formulir pasang baru memudahkan petugas datang tepat ke alamat
+      rumah.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#2e7d32;">HS</div>
+        <div>
+          <div class="nm">Haris Setiadi</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Tidak lagi dipusingkan tumpukan kertas struk pembayaran karena seluruh arsip digital tersimpan rapi.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#4a148c;">IW</div>
+        <div>
+          <div class="nm">Indra Wijanarko</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Penanganan laporan gangguan jaringan terasa makin terukur dan profesional berkat sistem pemantauan
+      tiket.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1a73e8;">JK</div>
+        <div>
+          <div class="nm">Jihan Kusuma</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Transaksi memakai kode QRIS terasa paling praktis, cukup pindai sekali dan token langsung tersedia.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#ad1457;">KP</div>
+        <div>
+          <div class="nm">Karina Puspita</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Tampilan layar bersih dari gangguan iklan sehingga proses mengecek dan membayar tagihan sangat
+      nyaman.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1b5e20;">LH</div>
+        <div>
+          <div class="nm">Lukmanul Hakim</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Sangat meringankan aktivitas ibu rumah tangga karena isi pulsa listrik cukup dilakukan dari
+      genggaman.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#e65100;">MA</div>
+        <div>
+          <div class="nm">Mona Anggraini</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Data daya terpasang dan golongan tarif tercantum rapi di detail profil setiap nomor ID pelanggan.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#0d47a1;">NP</div>
+        <div>
+          <div class="nm">Noval Pratama</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Walau dipakai pada jam sibuk awal bulan, respon server tetap cepat dan tidak mengalami kemacetan.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#558b2f;">OK</div>
+        <div>
+          <div class="nm">Oki Kurnia</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Fitur ulasan kinerja petugas setelah perbaikan selesai sangat bagus untuk menjaga kualitas layanan.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#880e4f;">PP</div>
+        <div>
+          <div class="nm">Putri Permatasari</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Mengelola tagihan listrik untuk beberapa kios jualan kini teratur tanpa takut ada satu pun terlewat.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#006064;">RS</div>
+        <div>
+          <div class="nm">Ridho Saputra</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Petunjuk mandiri untuk mengatasi peringatan pada layar meteran sangat mudah dipraktikkan di rumah.
+    </div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1565c0;">SK</div>
+        <div>
+          <div class="nm">Siti Khairani</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Cek jadwal pemeliharaan jaringan sebelum mulai rapat kerja daring benar-benar menyelamatkan jadwal
+      saya.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#bf360c;">TH</div>
+        <div>
+          <div class="nm">Tedi Hermawan</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Tombol salin kode token sekali sentuh sangat praktis ketika harus mengirim nomor kWh ke anggota
+      keluarga.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#2e7d32;">UF</div>
+        <div>
+          <div class="nm">Umi Fadilah</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Penjelasan syarat pengajuan perubahan nama pelanggan disusun sistematis sehingga mudah dilengkapi.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#4a148c;">VS</div>
+        <div>
+          <div class="nm">Vina Salsabila</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Kestabilan koneksi server makin prima, semua pengecekan tagihan bulan ini terbuka hanya dalam
+      sekejap.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1a73e8;">WN</div>
+        <div>
+          <div class="nm">Wawan Nugroho</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Enak sekali buat anak kos yang patungan beli pulsa listrik karena rincian struk langsung bisa
+      dibagikan.</div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#ad1457;">YK</div>
+        <div>
+          <div class="nm">Yanti Kartika</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Pengingat rutin catat meter mandiri setiap akhir bulan sangat membantu agar tidak lupa mengirim
+      foto.</div>
+  </div>
+  <div class="rc rc-light">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#1b5e20;">ZM</div>
+        <div>
+          <div class="nm">Zidan Mahendra</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Proses verifikasi transaksi dari berbagai dompet digital berlangsung hampir instan tanpa jeda lama.
+    </div>
+  </div>
+  <div class="rc rc-dark">
+    <div class="hd">
+      <div class="lf">
+        <div class="av" style="background:#e65100;">AK</div>
+        <div>
+          <div class="nm">Arif Kurniawan</div>
+          <div class="mt"><span class="st">★★★★★</span><span class="dt">23/11/26</span></div>
+        </div>
+      </div>
+      <div class="do">⋮</div>
+    </div>
+    <div class="tx">Benar-benar aplikasi serbaguna untuk segala kebutuhan listrik rumah tangga maupun usaha kecil
+      menengah.</div>
+  </div>
+</body>
+
+</html>

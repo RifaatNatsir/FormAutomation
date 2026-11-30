@@ -7,6 +7,7 @@ IMAGE_ROOT = ROOT / 'Gambar Ulasan PLN Mobile'
 HTML_ROOT = IMAGE_ROOT / 'HTML'
 EXPORT_ROOT = ROOT / 'Hasil Ekspor'
 PART_SUFFIX = re.compile(r'\bPart\s+([1-9][0-9]*)\.html$', re.I)
+CARD_OPEN_TAG = re.compile(r'<div\s+class="(?:[^"]*\s)?(?:review-card|rc)(?:\s[^"]*)?"\s*>')
 
 
 def discover_sources():
