@@ -466,6 +466,23 @@ def choose_reviews(reviews, progress):
                 print(f'Pilihan belum valid: {error}. Silakan masukkan lagi.')
 
 
+def run_export_reviews():
+    try:
+        from export_reviews import main as export_images
+    except ModuleNotFoundError as error:
+        for candidate in (ROOT / '.venv/bin/python', ROOT / '.venv/Scripts/python.exe'):
+            if candidate.is_file():
+                result = subprocess.run([str(candidate), str(ROOT / 'export_reviews.py')])
+                if result.returncode != 0:
+                    raise RuntimeError(f'Ekspor gambar gagal dengan kode {result.returncode}.') from error
+                return
+        raise RuntimeError(
+            f'Modul "{error.name}" tidak ditemukan dan .venv tidak tersedia. '
+            'Pasang requirements.txt atau jalankan dengan Python .venv.'
+        ) from error
+    export_images([])
+
+
 def interactive():
     print('\n=== AUTOMASI ULASAN PLN MOBILE ===')
     print('Pilih foto di menu ini; tidak perlu mengetik perintah terminal.')
@@ -479,8 +496,7 @@ def interactive():
             if action == '0':
                 return 0
             if action == '1':
-                from export_reviews import main as export_images
-                export_images([])
+                run_export_reviews()
                 reviews = load_reviews()
                 break
             if action == '2':

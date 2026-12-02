@@ -11,6 +11,17 @@ from project_paths import CARD_OPEN_TAG, IMAGE_ROOT, EXPORT_ROOT, PART_SUFFIX, d
 OUTPUT = IMAGE_ROOT
 
 
+def launch_browser(playwright):
+    """Buka browser headless dari Edge, Chrome, atau Chromium bawaan Playwright."""
+    last_error = None
+    for options in ({'channel': 'msedge'}, {'channel': 'chrome'}, {}):
+        try:
+            return playwright.chromium.launch(headless=True, **options)
+        except PlaywrightError as error:
+            last_error = error
+    raise last_error
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('file', nargs='?', type=Path, help='File HTML tertentu yang ingin diekspor')
@@ -37,10 +48,7 @@ def main(argv=None):
             parser.error(f'File tidak ditemukan: {source}')
     files = []
     with sync_playwright() as p:
-        try:
-            browser = p.chromium.launch(channel='msedge', headless=True)
-        except PlaywrightError:
-            browser = p.chromium.launch(headless=True)
+        browser = launch_browser(p)
         page = browser.new_page(viewport={'width': 800, 'height': 900}, device_scale_factor=2)
         for source, folder in jobs:
             folder.mkdir(parents=True, exist_ok=True)
